@@ -3,7 +3,7 @@
 Analysis of 206,209 grocery customers and 3.2M orders to find where
 repeat purchases are lost, and three campaign designs to win them back.
 
-**Live dashboard:** https://datastudio.google.com/u/0/reporting/6726e8d1-85d3-4874-8412-d7f8ca1e9fc5/page/IumFG/edit
+**Live dashboard:** (https://datastudio.google.com/reporting/6726e8d1-85d3-4874-8412-d7f8ca1e9fc5)
 
 ## Business question
 Which customers are slowing down, and what should a fresh-grocery
